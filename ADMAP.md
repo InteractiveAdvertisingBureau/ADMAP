@@ -29,7 +29,7 @@ Edik Mitelman, AppsFlyer; Tal Inbar, AppsFlyer; Andrew Knox, Decentriq; Andrei L
 
 ## IAB Tech Lab Lead 
 
-Miguel Morales, Director Addressability & Privacy Enhancing Technologies (PETs) Shailley Singh, EVP Product & COO, IAB Tech Lab 
+Rowena Lam, Senior Director, Privacy & Data, IAB Tech Lab, Shailley Singh, EVP Product & COO, IAB Tech Lab 
 
 ## About IAB Tech Lab 
 
